@@ -1,0 +1,842 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="QistBook - Simple and modern qist tracking app with PDF export, reminders, and progress monitoring. Designed for Pakistan."
+    />
+    <meta
+      name="keywords"
+      content="qist, committee, tracking, Pakistan, finance, payments, PDF export"
+    />
+    <meta property="og:title" content="QistBook - Track Your Qists with Ease" />
+    <meta
+      property="og:description"
+      content="Simple and modern qist tracking with PDF export, reminders, and progress monitoring."
+    />
+    <meta property="og:type" content="website" />
+    <title>QistBook - Track Your Qists with Ease</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">
+          <div class="logo-icon">Q</div>
+          <span>QistBook</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#screenshots" class="nav-link">Screenshots</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#team" class="nav-link">Team</a></li>
+          <li><a href="#feedback" class="nav-link">Feedback</a></li>
+          <li><a href="#download" class="nav-link">Download</a></li>
+        </ul>
+        <a href="#download" class="btn-primary nav-cta">Download APK</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-container">
+        <div class="hero-content reveal">
+          <div class="hero-badge"><span>🇵🇰</span> Made for Pakistan</div>
+          <h1 class="hero-title">
+            Track Your <span class="highlight">Qists</span> with Ease
+          </h1>
+          <p class="hero-desc">
+            Simple and modern qist tracking with PDF export, reminders, and
+            progress monitoring. Stay on top of every payment — effortlessly.
+          </p>
+          <div class="hero-buttons">
+            <a href="#download" class="btn-primary">
+              <i class="fa-solid fa-download"></i> Download APK
+            </a>
+            <a href="#features" class="btn-outline">
+              <i class="fa-solid fa-circle-play"></i> Learn More
+            </a>
+          </div>
+          <p class="hero-trust">
+            <i class="fa-solid fa-shield-halved"></i> Free &nbsp;•&nbsp; Android
+            &nbsp;•&nbsp; No account required
+          </p>
+        </div>
+        <div class="hero-visual reveal-right">
+          <div class="phone-wrap">
+            <div class="float-badge badge-top">
+              <i class="fa-solid fa-list-check"></i> 12 Active Qists
+            </div>
+            <div class="phone-mockup">
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                  <div class="app-header">
+                    <span class="app-header-title">QistBook</span>
+                    <i class="fa-solid fa-bell app-header-icon"></i>
+                  </div>
+                  <div class="app-stats-row">
+                    <div class="app-stat-card green">
+                      <div class="app-stat-num">12</div>
+                      <div class="app-stat-lbl">Active</div>
+                    </div>
+                    <div class="app-stat-card blue">
+                      <div class="app-stat-num">8</div>
+                      <div class="app-stat-lbl">Done</div>
+                    </div>
+                    <div class="app-stat-card orange">
+                      <div class="app-stat-num">2</div>
+                      <div class="app-stat-lbl">Cancelled</div>
+                    </div>
+                  </div>
+                  <div class="app-section-title">Recent Qists</div>
+                  <div class="app-qist-item">
+                    <div class="app-qist-dot green-dot"></div>
+                    <div class="app-qist-info">
+                      <div class="app-qist-name">Home Appliances</div>
+                      <div class="app-qist-sub">6/12 paid</div>
+                    </div>
+                    <div class="app-qist-amount">5,000</div>
+                  </div>
+                  <div class="app-qist-item">
+                    <div class="app-qist-dot blue-dot"></div>
+                    <div class="app-qist-info">
+                      <div class="app-qist-name">Mobile Phone</div>
+                      <div class="app-qist-sub">10/12 paid</div>
+                    </div>
+                    <div class="app-qist-amount">3,500</div>
+                  </div>
+                  <div class="app-qist-item">
+                    <div class="app-qist-dot orange-dot"></div>
+                    <div class="app-qist-info">
+                      <div class="app-qist-name">Furniture Set</div>
+                      <div class="app-qist-sub">2/10 paid</div>
+                    </div>
+                    <div class="app-qist-amount">8,000</div>
+                  </div>
+                  <div class="app-progress-bar-wrap">
+                    <div class="app-progress-label">Overall Progress</div>
+                    <div class="app-progress-track">
+                      <div class="app-progress-fill" style="width: 65%"></div>
+                    </div>
+                    <div class="app-progress-pct">65%</div>
+                  </div>
+                </div>
+                <div class="phone-home-bar"></div>
+              </div>
+            </div>
+            <div class="float-badge badge-bottom">
+              <i class="fa-solid fa-rupee-sign"></i> PKR 45,000 tracked
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-wave">
+        <svg
+          viewBox="0 0 1440 80"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z"
+            fill="#ffffff"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">Features</div>
+          <h2 class="section-title">Everything You Need</h2>
+          <p class="section-sub">
+            Powerful features designed for seamless qist management
+          </p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap green-bg">
+              <i class="fa-solid fa-chart-bar"></i>
+            </div>
+            <h3>Ongoing Qist Tracking</h3>
+            <p>
+              Monitor all your active qists in one place with real-time status
+              updates and clear overviews.
+            </p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap teal-bg">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3>Progress Monitoring</h3>
+            <p>
+              Visual progress bars show exactly how many qists are completed vs
+              remaining at a glance.
+            </p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap blue-bg">
+              <i class="fa-solid fa-money-bill-wave"></i>
+            </div>
+            <h3>Monthly Payment Tracking</h3>
+            <p>
+              Log and track monthly payments with dates, amounts, and status for
+              complete financial clarity.
+            </p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap purple-bg">
+              <i class="fa-solid fa-file-pdf"></i>
+            </div>
+            <h3>PDF Export &amp; Sharing</h3>
+            <p>
+              Export complete qist details as professional PDF documents and
+              share them instantly.
+            </p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap orange-bg">
+              <i class="fa-solid fa-bell"></i>
+            </div>
+            <h3>Smart Reminders</h3>
+            <p>
+              Never miss a payment with intelligent push notifications and
+              customizable reminders.
+            </p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap sky-bg">
+              <i class="fa-solid fa-cloud"></i>
+            </div>
+            <h3>Firebase Cloud Sync</h3>
+            <p>
+              Your data is safely backed up and synced across devices via
+              Firebase in real time.
+            </p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap pink-bg">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3>Clean Modern UI</h3>
+            <p>
+              Beautiful, intuitive interface designed for ease of use — no
+              learning curve required.
+            </p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap dark-bg">
+              <i class="fa-solid fa-moon"></i>
+            </div>
+            <h3>Dark Mode Support</h3>
+            <p>
+              Switch between light and dark themes for comfortable viewing in
+              any environment.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTICS SECTION -->
+    <section class="stats-section" id="stats">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">Dashboard</div>
+          <h2 class="section-title">Built for Real Users</h2>
+          <p class="section-sub">
+            A complete qist management system at your fingertips
+          </p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <div class="stat-icon-wrap">
+              <i class="fa-solid fa-clipboard-list"></i>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number" data-target="12">0</div>
+              <div class="stat-label">Ongoing Qists</div>
+              <div class="stat-desc">Track Active</div>
+            </div>
+            <div class="stat-bar" style="--fill: 70%"></div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-icon-wrap teal">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number" data-target="8">0</div>
+              <div class="stat-label">Completed Qists</div>
+              <div class="stat-desc">Mark Done</div>
+            </div>
+            <div class="stat-bar teal-bar" style="--fill: 50%"></div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-icon-wrap orange">
+              <i class="fa-solid fa-circle-xmark"></i>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number" data-target="2">0</div>
+              <div class="stat-label">Cancelled Qists</div>
+              <div class="stat-desc">Stay Organized</div>
+            </div>
+            <div class="stat-bar orange-bar" style="--fill: 20%"></div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-icon-wrap purple">
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number" data-target="65">0</div>
+              <div class="stat-label">Progress Tracking</div>
+              <div class="stat-desc">Visual Charts</div>
+            </div>
+            <div class="stat-bar purple-bar" style="--fill: 65%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREENSHOTS SECTION -->
+    <section class="screenshots" id="screenshots">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">Preview</div>
+          <h2 class="section-title">See It In Action</h2>
+          <p class="section-sub">
+            A clean, intuitive interface designed for everyone
+          </p>
+        </div>
+        <div class="carousel-wrapper">
+          <button
+            class="carousel-btn prev-btn"
+            id="prevBtn"
+            aria-label="Previous"
+          >
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <div class="carousel-track-wrap">
+            <div class="carousel-track" id="carouselTrack">
+              <div class="carousel-slide">
+                <div class="slide-img-wrap">
+                  <img
+                    src="assets/images/splash.png"
+                    alt="Splash Screen"
+                    onerror="
+                      this.style.display = 'none';
+                      this.nextElementSibling.style.display = 'flex';
+                    "
+                  />
+                  <div class="img-placeholder" style="display: none">
+                    <i class="fa-solid fa-image"></i><span>splash.png</span>
+                  </div>
+                </div>
+                <p class="slide-label">Splash Screen</p>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-img-wrap">
+                  <img
+                    src="assets/images/login.png"
+                    alt="Login Screen"
+                    onerror="
+                      this.style.display = 'none';
+                      this.nextElementSibling.style.display = 'flex';
+                    "
+                  />
+                  <div class="img-placeholder" style="display: none">
+                    <i class="fa-solid fa-image"></i><span>login.png</span>
+                  </div>
+                </div>
+                <p class="slide-label">Login Screen</p>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-img-wrap">
+                  <img
+                    src="assets/images/home.png"
+                    alt="Home Screen"
+                    onerror="
+                      this.style.display = 'none';
+                      this.nextElementSibling.style.display = 'flex';
+                    "
+                  />
+                  <div class="img-placeholder" style="display: none">
+                    <i class="fa-solid fa-image"></i><span>home.png</span>
+                  </div>
+                </div>
+                <p class="slide-label">Home Screen</p>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-img-wrap">
+                  <img
+                    src="assets/images/add_qist.png"
+                    alt="Add Qist Screen"
+                    onerror="
+                      this.style.display = 'none';
+                      this.nextElementSibling.style.display = 'flex';
+                    "
+                  />
+                  <div class="img-placeholder" style="display: none">
+                    <i class="fa-solid fa-image"></i><span>add_qist.png</span>
+                  </div>
+                </div>
+                <p class="slide-label">Add Qist Screen</p>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-img-wrap">
+                  <img
+                    src="assets/images/details.png"
+                    alt="Qist Details"
+                    onerror="
+                      this.style.display = 'none';
+                      this.nextElementSibling.style.display = 'flex';
+                    "
+                  />
+                  <div class="img-placeholder" style="display: none">
+                    <i class="fa-solid fa-image"></i><span>details.png</span>
+                  </div>
+                </div>
+                <p class="slide-label">Qist Details</p>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-img-wrap">
+                  <img
+                    src="assets/images/settings.png"
+                    alt="Settings Screen"
+                    onerror="
+                      this.style.display = 'none';
+                      this.nextElementSibling.style.display = 'flex';
+                    "
+                  />
+                  <div class="img-placeholder" style="display: none">
+                    <i class="fa-solid fa-image"></i><span>settings.png</span>
+                  </div>
+                </div>
+                <p class="slide-label">Settings Screen</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-btn next-btn" id="nextBtn" aria-label="Next">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+        <div class="carousel-dots" id="carouselDots">
+          <button class="dot active" data-index="0"></button>
+          <button class="dot" data-index="1"></button>
+          <button class="dot" data-index="2"></button>
+          <button class="dot" data-index="3"></button>
+          <button class="dot" data-index="4"></button>
+          <button class="dot" data-index="5"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content reveal">
+            <div class="section-badge">About</div>
+            <h2 class="section-title">What is QistBook?</h2>
+            <p>
+              QistBook is a modern mobile application built to simplify qist and
+              committee tracking for everyday users in Pakistan. Managing
+              monthly installments has never been this easy.
+            </p>
+            <p>
+              Whether you are tracking a single qist or managing multiple
+              committees, QistBook gives you a clear picture of your financial
+              commitments — all in one place.
+            </p>
+            <ul class="about-list">
+              <li>
+                <i class="fa-solid fa-circle-check"></i> Designed for easy qist
+                management
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check"></i> Useful for personal
+                qist tracking
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check"></i> Practical for Pakistani
+                users
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check"></i> Simple and easy-to-use
+                system
+              </li>
+            </ul>
+            <a href="#download" class="btn-primary">Get the App</a>
+          </div>
+          <div class="about-visual reveal-right">
+            <div class="about-card">
+              <div class="about-card-header">
+                <div class="about-logo">Q</div>
+                <div>
+                  <div class="about-app-name">QistBook</div>
+                  <div class="about-app-ver">
+                    Version 1.0.0 &nbsp;·&nbsp; 10 May 2026
+                  </div>
+                </div>
+              </div>
+              <div class="about-stats">
+                <div class="about-stat">
+                  <i class="fa-solid fa-mobile-screen"></i
+                  ><span>Android App</span>
+                </div>
+                <div class="about-stat">
+                  <i class="fa-solid fa-fire"></i><span>Firebase Powered</span>
+                </div>
+                <div class="about-stat">
+                  <i class="fa-solid fa-file-pdf"></i><span>PDF Export</span>
+                </div>
+                <div class="about-stat">
+                  <i class="fa-solid fa-moon"></i><span>Dark Mode</span>
+                </div>
+                <div class="about-stat">
+                  <i class="fa-solid fa-bell"></i><span>Reminders</span>
+                </div>
+                <div class="about-stat">
+                  <i class="fa-solid fa-lock"></i
+                  ><span>Secure &amp; Private</span>
+                </div>
+                <div class="about-stat">
+                  <i class="fa-solid fa-tag"></i><span>Version 1.0.0</span>
+                </div>
+                <div class="about-stat">
+                  <i class="fa-solid fa-calendar-days"></i
+                  ><span>Released: 10 May 2026</span>
+                </div>
+              </div>
+              <div class="about-tech">
+                <span class="tech-tag">Android</span>
+                <span class="tech-tag">Firebase</span>
+                <span class="tech-tag">Java/Kotlin</span>
+                <span class="tech-tag">PDF</span>
+                <span class="tech-tag">Free</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section class="team" id="team">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">The Team</div>
+          <h2 class="section-title">Meet the Developers</h2>
+          <p class="section-sub">The people who built and designed QistBook</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card reveal">
+            <div class="team-avatar app-dev">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <div class="team-role-badge">App Developer</div>
+            <h3 class="team-name">Yousaf Manan</h3>
+            <p class="team-email">
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:yousafmanan123@gmail.com"
+                >yousafmanan123@gmail.com</a
+              >
+            </p>
+            <div class="team-meta">
+              <span
+                ><i class="fa-brands fa-github"></i>
+                <a
+                  href="https://github.com/Yousafmanan"
+                  target="_blank"
+                  rel="noopener"
+                  >Yousafmanan</a
+                ></span
+              >
+              <span
+                ><i class="fa-brands fa-linkedin-in"></i>
+                <a
+                  href="https://www.linkedin.com/in/yousaf-manan-148669279/"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                ></span
+              >
+            </div>
+            <div class="team-tags">
+              <span class="tech-tag">Android</span>
+              <span class="tech-tag">Firebase</span>
+              <span class="tech-tag">Java/Kotlin</span>
+            </div>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar web-dev">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <div class="team-role-badge web-badge">Website Developer</div>
+            <h3 class="team-name">Faisal Manan</h3>
+            <p class="team-email">
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:faisalmanan320@gmail.com"
+                >faisalmanan320@gmail.com</a
+              >
+            </p>
+            <div class="team-meta">
+              <span
+                ><i class="fa-brands fa-github"></i>
+                <a
+                  href="https://github.com/FaisalManan"
+                  target="_blank"
+                  rel="noopener"
+                  >FaisalManan</a
+                ></span
+              >
+              <span
+                ><i class="fa-brands fa-linkedin-in"></i>
+                <a
+                  href="https://www.linkedin.com/in/faisal-manan-94775a29b/"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                ></span
+              >
+            </div>
+            <div class="team-tags">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEEDBACK SECTION -->
+    <section class="feedback-section" id="feedback">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">Feedback</div>
+          <h2 class="section-title">We'd Love to Hear from You</h2>
+          <p class="section-sub">
+            Send us your feedback, suggestions, or bug reports — we read every
+            message
+          </p>
+        </div>
+        <div class="feedback-card reveal">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fb-name"
+                ><i class="fa-solid fa-user"></i> Your Name</label
+              >
+              <input
+                type="text"
+                id="fb-name"
+                placeholder="e.g. Ali Hassan"
+                autocomplete="name"
+              />
+            </div>
+            <div class="form-group">
+              <label for="fb-email"
+                ><i class="fa-solid fa-envelope"></i> Your Email
+                <span class="label-opt">(optional)</span></label
+              >
+              <input
+                type="email"
+                id="fb-email"
+                placeholder="your@email.com"
+                autocomplete="email"
+              />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fb-type"
+              ><i class="fa-solid fa-tag"></i> Message Type</label
+            >
+            <select id="fb-type">
+              <option value="">Select a category...</option>
+              <option value="General Feedback">💬 General Feedback</option>
+              <option value="Bug Report">🐛 Bug Report</option>
+              <option value="Feature Suggestion">💡 Feature Suggestion</option>
+              <option value="Question">❓ Question</option>
+              <option value="Other">📌 Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fb-msg"
+              ><i class="fa-solid fa-message"></i> Message
+              <span class="label-req">*</span></label
+            >
+            <textarea
+              id="fb-msg"
+              placeholder="Tell us what's on your mind..."
+              maxlength="500"
+            ></textarea>
+            <div class="char-count"><span id="fb-char">0</span> / 500</div>
+          </div>
+          <button class="btn-primary btn-send-feedback" id="btnSendFeedback">
+            <i class="fa-solid fa-paper-plane"></i> Send via Gmail
+          </button>
+          <div class="feedback-error" id="feedbackError">
+            <i class="fa-solid fa-triangle-exclamation"></i> Please write a
+            message before sending.
+          </div>
+          <div class="feedback-success" id="feedbackSuccess">
+            <i class="fa-solid fa-circle-check"></i> Gmail opened! Your message
+            is ready to send.
+          </div>
+          <hr class="feedback-divider" />
+          <p class="feedback-alt-label">Or reach us directly:</p>
+          <div class="feedback-contact-pills">
+            <a href="mailto:yousafmanan123@gmail.com" class="feedback-pill">
+              <i class="fa-solid fa-envelope"></i> yousafmanan123@gmail.com
+            </a>
+            <a href="mailto:faisalmanan320@gmail.com" class="feedback-pill">
+              <i class="fa-solid fa-envelope"></i> faisalmanan320@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD SECTION -->
+    <section class="download" id="download">
+      <div class="container">
+        <div class="download-inner reveal">
+          <div class="download-icon"><i class="fa-brands fa-android"></i></div>
+          <h2>Ready to Get Started?</h2>
+          <p>
+            Download QistBook for free and start tracking your qists today. No
+            sign-up required.
+          </p>
+          <a
+            href="https://github.com/FaisalManan/QistBook/releases/download/v1.0/QistBook.apk"
+            class="btn-download"
+          >
+            <i class="fa-solid fa-download"></i> Download APK
+          </a>
+          <div class="download-pills">
+            <span class="pill"
+              ><i class="fa-solid fa-tag"></i> Version 1.0.0</span
+            >
+            <span class="pill"
+              ><i class="fa-brands fa-android"></i> Android 6.0+</span
+            >
+            <span class="pill"
+              ><i class="fa-solid fa-gift"></i> Free Download</span
+            >
+          </div>
+          <p class="play-note">
+            <i class="fa-brands fa-google-play"></i> Coming soon to Google Play
+            Store
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <div class="logo-icon">Q</div>
+              <span>QistBook</span>
+            </div>
+            <p>
+              Simple and modern qist tracking designed for Pakistan. Stay on top
+              of every payment.
+            </p>
+            <div class="footer-social">
+              <a
+                href="https://github.com/Yousafmanan"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/yousaf-manan-148669279/"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="mailto:yousafmanan123@gmail.com" aria-label="Email"
+                ><i class="fa-solid fa-envelope"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#screenshots">Screenshots</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#team">Team</a></li>
+              <li><a href="#feedback">Feedback</a></li>
+              <li><a href="#download">Download</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <ul>
+              <li>
+                <a
+                  href="https://github.com/Yousafmanan"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="fa-brands fa-github"></i> GitHub</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/yousaf-manan-148669279/"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a
+                >
+              </li>
+              <li>
+                <a href="mailto:yousafmanan123@gmail.com"
+                  ><i class="fa-solid fa-envelope"></i> Email Us</a
+                >
+              </li>
+              <li>
+                <a href="#feedback"
+                  ><i class="fa-solid fa-paper-plane"></i> Send Feedback</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 QistBook. All rights reserved. &nbsp;|&nbsp;
+            <a href="#">Privacy Policy</a> &nbsp;|&nbsp; Made with
+            <span class="heart">&#10084;</span> in Pakistan
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
