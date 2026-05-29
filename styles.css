@@ -192,17 +192,17 @@ img {
   color: var(--green);
 }
 
-.logo-icon {
-  width: 36px;
-  height: 36px;
-  background: linear-gradient(135deg, var(--green), var(--green-light));
-  color: white;
+.logo-icon-img {
+  width: 50px;
+  height: 50px;
   border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 900;
-  font-size: 1.1rem;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.logo-icon-img:hover {
+  transform: scale(1.05);
 }
 
 .nav-links {
@@ -823,6 +823,7 @@ img {
 
 .carousel-track-wrap {
   flex: 1;
+  min-width: 0;
   overflow: hidden;
   border-radius: var(--radius);
 }
@@ -830,12 +831,15 @@ img {
 .carousel-track {
   display: flex;
   gap: 0;
+  will-change: transform;
   transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .carousel-slide {
-  min-width: 100%;
-  flex-shrink: 0;
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -875,6 +879,7 @@ img {
 
 .slide-img-wrap {
   width: 280px;
+  max-width: 90%;
   border-radius: 12px;
   overflow: hidden;
   display: flex;
@@ -1666,6 +1671,16 @@ img {
     width: 36px;
     height: 36px;
     font-size: 0.85rem;
+  }
+
+  /* On mobile: hide arrow buttons so track gets full width, swipe to navigate */
+  @media (max-width: 480px) {
+    .carousel-btn {
+      display: none;
+    }
+    .carousel-wrapper {
+      gap: 0;
+    }
   }
   .feedback-card {
     padding: 28px 20px;
